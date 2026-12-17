@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AgendaTurnos: información y solicitud simulada de horas médicas.">
+  <title>AgendaTurnos | Atención ambulatoria</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="/" aria-label="AgendaTurnos, inicio"><span class="brand-mark">+</span> AgendaTurnos</a>
+      <span class="service-pill"><span class="status-dot"></span> Servicio disponible</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">CENTROS DE ATENCIÓN AMBULATORIA</p>
+        <h1>Tu salud, con una agenda más simple.</h1>
+        <p class="hero-copy">Revisa nuestras especialidades y horarios referenciales. Puedes enviar una solicitud de hora de demostración.</p>
+        <a class="primary-link" href="#solicitud">Solicitar una hora <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-card" aria-label="Información de atención">
+        <span class="hero-icon">✚</span>
+        <strong>Atención cercana</strong>
+        <span>Información clara para organizar tu visita.</span>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="specialties-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">NUESTROS SERVICIOS</p><h2 id="specialties-title">Especialidades</h2></div>
+        <span class="muted">Horarios simulados</span>
+      </div>
+      <div class="specialty-grid">
+        <article class="specialty-card"><span class="specialty-icon">♡</span><h3>Medicina general</h3><p>Evaluación y orientación de salud.</p><span class="availability">Lun. a vie. · 09:00–17:00</span></article>
+        <article class="specialty-card"><span class="specialty-icon">⌁</span><h3>Cardiología</h3><p>Atención para salud cardiovascular.</p><span class="availability">Mar. y jue. · 10:00–16:00</span></article>
+        <article class="specialty-card"><span class="specialty-icon">✦</span><h3>Dermatología</h3><p>Orientación para el cuidado de la piel.</p><span class="availability">Lun. y mié. · 09:30–15:30</span></article>
+        <article class="specialty-card"><span class="specialty-icon">⌂</span><h3>Traumatología</h3><p>Evaluación del sistema musculoesquelético.</p><span class="availability">Mié. y vie. · 11:00–17:00</span></article>
+      </div>
+      <p class="notice">Los horarios son referenciales y no representan disponibilidad real ni una reserva confirmada.</p>
+    </section>
+
+    <section class="section request-section" id="solicitud" aria-labelledby="request-title">
+      <div class="request-intro"><p class="eyebrow">FORMULARIO DE DEMOSTRACIÓN</p><h2 id="request-title">Solicita una hora</h2><p>Completa los datos para probar el formulario. Esta versión no envía ni almacena información.</p></div>
+      <form id="appointment-form" class="request-form">
+        <label for="full-name">Nombre completo</label><input id="full-name" name="fullName" type="text" placeholder="Ingresa tu nombre" required>
+        <label for="email">Correo electrónico</label><input id="email" name="email" type="email" placeholder="nombre@correo.cl" required>
+        <label for="specialty">Especialidad</label><select id="specialty" name="specialty" required><option value="">Selecciona una especialidad</option><option>Medicina general</option><option>Cardiología</option><option>Dermatología</option><option>Traumatología</option></select>
+        <label for="preferred-date">Fecha preferida</label><input id="preferred-date" name="preferredDate" type="date" required>
+        <button type="submit">Enviar solicitud de prueba</button>
+        <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><div class="container footer-content"><span>© 2026 AgendaTurnos · Proyecto académico</span><a href="/verificacion.html">Verificación del servicio</a></div></footer>
+  <script src="app.js"></script>
+</body>
+</html>

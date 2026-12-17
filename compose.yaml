@@ -1,0 +1,10 @@
+services:
+  agendaturnos:
+    image: agendaturnos:local
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: agendaturnos-web
+    ports:
+      - "8080:80"
+    restart: unless-stopped
